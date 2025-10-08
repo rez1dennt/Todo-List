@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Красивый To-Do список</title>
+</head>
+<body>
+    <div class="todo-container">
+        <h1>Мои Задачи</h1>
+        
+        <div class="input-section">
+            <input class="todo-input" type="text" data-todoInput placeholder="Добавьте новую задачу...">
+            <button class="add-btn" data-add-button>Добавить</button>
+        </div>
+        
+        <ul class="todo-list" data-todo-list>
+            <!-- Задачи будут добавляться здесь -->
+        </ul>
+        
+        <div class="stats" data-stats>
+            Всего задач: <span data-total-count>0</span> | Выполнено: <span data-completed-count>0</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
